@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Current Weather - Karelia UAS</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+ <!-- Damayanthi work -->
+   <!-- Khizar work -->
+    <!-- Mahdi work -->
+
+<body>
+  <div class="wrap">
+    <section class="grid-top">
+      <!-- Left: Hourly Temperature Chart -->
+      <div class="panel">
+        <div class="panel-head">
+          <div class="location-header">Hourly Temperature</div>
+        </div>
+        <div class="panel-body stack">
+          <div class="row" style="align-items:center; justify-content:space-between;">
+            <div class="now">
+              <div class="subtle">Now</div>
+              <div class="now-temp" id="nowTemp">--</div>
+            </div>
+            <div class="subtle">Indoor • Outdoor</div>
+          </div>
+          <canvas id="hourlyChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Right: Metrics -->
+      <div class="panel">
+        <div class="panel-head">
+          <div class="location-title">Joensuu<br>Finland</div>
+          <div class="timestamp" id="timestamp">Last updated: --:--</div>
+        </div>
+        <div class="panel-body">
+          <!-- Inline temperatures -->
+            <!-- Khizar work -->
+          <div class="metrics-grid-inline">
+            <div class="oval-widget" id="insideTempWidget" data-state="loading">
+              <div class="oval-value" id="insideT">--°C</div>
+              <div class="oval-sub">Inside Temperature</div>
+            </div>
+            <div class="oval-widget" id="outsideTempWidget" data-state="loading">
+              <div class="oval-value" id="outsideT">--°C</div>
+              <div class="oval-sub">Outside Temperature</div>
+            </div>
+          </div>
+          <!-- Mahdi work -->
+          <div class="metrics-grid">
+            <div class="oval-widget" id="insideHumWidget" data-state="loading">
+              <div class="oval-value" id="insideH">--%</div>
+              <div class="oval-sub">Inside Humidity</div>
+            </div>
+            <div class="oval-widget" id="outsideHumWidget" data-state="loading">
+              <div class="oval-value" id="outsideH">--%</div>
+              <div class="oval-sub">Outside Humidity</div>
+            </div>
+          </div>
+          <!-- Damayanthi work -->
+          <div class="oval-widget pressure-widget" id="pressureWidget" data-state="loading">
+            <div class="oval-value" id="pressure">---- hPa</div>
+            <div class="oval-sub">Pressure</div>
+          </div>
+        </div>
+      </div>
+    </section>
+ <!-- Damayanthi work -->
+    <!-- Bottom Forecast -->
+    <section class="panel">
+      <div class="panel-head">
+        <div class="title">Weather Forecast</div>
+        <div class="subtle">next 7 days</div>
+      </div>
+      <div class="panel-body forecast-body">
+        <canvas id="dailyChart"></canvas>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
